@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Pagi Kedua</title>
+<meta name="claude:search" content="Portofolio developer berbentuk film pendek bergaya anime. Matahari terbit sebagai layar loading, tombol Explore memulai cerita bersuara, lalu motor berhenti di bengkel, warung kopi, dan menara sinyal untuk memperlihatkan tiga aplikasi Android. Berlatar Kota Metro dan kebun nanas di Lampung. Situs pribadi, showcase interaktif.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap">
+<style>
+:root{color-scheme:dark;--mlm:#0E1838;--krm:#FFF3DF;--jing:#FF8A3D;--redup:#C3CCEB}
+*{box-sizing:border-box;min-width:0}html,body{margin:0;height:100%;overflow:hidden;background:#0A1230;color:var(--krm);font:17px/1.6 "Zen Kaku Gothic New",system-ui,sans-serif}
+h1,h2,h3{font-family:"Dela Gothic One","Arial Black",sans-serif;font-weight:400;margin:0;line-height:1.15;text-wrap:balance}p{margin:0}a{color:inherit;text-underline-offset:4px}
+button,.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:9px 20px;border-radius:999px;border:0;background:var(--krm);color:var(--mlm);font:700 16px/1.2 "Zen Kaku Gothic New",system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,transform .2s,opacity .4s}button:hover,.btn:hover{background:var(--jing)}button:active{transform:scale(.96)}:focus-visible{outline:3px solid var(--jing);outline-offset:3px}[hidden]{display:none!important}
+#pg{position:fixed;inset:0;touch-action:none}#layar{position:absolute;inset:0;width:100%;height:100%;display:block}
+#muat{position:absolute;left:50%;top:9%;transform:translateX(-50%);text-align:center;display:grid;gap:18px;justify-items:center;width:min(92%,640px)}#muat h1{font-size:clamp(40px,7vw,84px);text-shadow:0 4px 0 #1B1840,0 0 30px #1B1840aa}#muat p{font-size:18px;font-weight:700;text-shadow:0 0 4px #141338,0 1px 10px #141338,0 0 18px #141338}
+#exp{font-size:20px;min-height:60px;padding:12px 40px;background:var(--jing)}#exp:hover{background:var(--krm)}.siap #exp{animation:dg 1.8s infinite}@keyframes dg{50%{box-shadow:0 0 0 14px #ff8a3d00}0%{box-shadow:0 0 0 0 #ff8a3daa}}
+#sub{position:absolute;left:50%;bottom:clamp(74px,12vh,110px);transform:translateX(-50%);width:max-content;max-width:min(92%,900px);padding:6px 18px;border-radius:10px;background:#0e1838b8;margin:0;text-align:center;font-weight:700;font-size:clamp(19px,2.1vw,27px);line-height:1.4;pointer-events:none}#sub:empty{display:none}
+.tb{position:absolute;right:16px;bottom:16px;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.tb button{min-height:44px;padding:8px 16px;font-size:15px;background:#0e1838c4;color:var(--krm)}.tb button:hover{background:var(--jing);color:var(--mlm)}
+#pnl{position:absolute;right:max(24px,3.4vw);top:50%;transform:translateY(-50%);width:min(390px,31vw);background:#0E1838ee;border-radius:14px;padding:28px;display:grid;gap:12px;justify-items:start;transition:opacity .45s,transform .6s cubic-bezier(.2,.9,.2,1)}#pnl.off{opacity:0;transform:translateY(-50%) translateX(60px);pointer-events:none;visibility:hidden;transition:opacity .3s,transform .3s,visibility 0s .3s}
+#pnl h2{font-size:clamp(26px,2.4vw,36px)}#pnl .no{color:var(--jing);font-weight:700}#pnl .tk{color:var(--redup);font-size:15px}.bar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+#nav{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:8px;align-items:center}#nav ol{list-style:none;margin:0;padding:0;display:flex}#nav ol button{background:none;padding:0;width:32px;min-height:44px}#nav ol button::before{content:"";width:12px;height:12px;border-radius:50%;background:#fff3df80;border:2px solid #0E1838;transition:.3s}#nav ol [aria-current=true]::before{background:var(--jing);width:18px;height:18px}
+dialog{border:0;padding:0;border-radius:18px;background:var(--mlm);color:var(--krm);width:min(720px,calc(100% - 28px));max-height:calc(100% - 40px)}dialog::backdrop{background:#060a1ecc}dialog>div{padding:clamp(20px,4vw,40px);display:grid;gap:20px}dialog h3{font-size:22px;color:var(--jing)}dialog ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}dialog li span{display:block;color:var(--redup);font-size:15px}
+@media(max-width:860px),(max-aspect-ratio:1/1){#layar{height:58%}.film #layar{top:8%;height:64%}#sub{bottom:auto;top:75%}#pnl{left:14px;right:14px;top:59%;bottom:70px;width:auto;transform:none;background:none;padding:12px 8px;overflow:auto;gap:7px;align-content:start}#pnl.off{transform:translateY(30px)}#pnl h2{font-size:25px}#pnl p{font-size:16px;line-height:1.5}#nav{width:100%;justify-content:center;bottom:10px;gap:2px}#nav>button{padding:8px 14px}.jel .tb{top:12px;bottom:auto}.muatan #layar{height:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="pg" class="muatan"><canvas id="layar" role="img" aria-label="Animasi perjalanan Raka dari Kota Metro"></canvas>
+<div id="muat"><h1>Pagi Kedua</h1><p>Perjalanan Raka Agi Saputra, full-stack developer dari Kota Metro</p><p id="sr">Dengan suara, sekitar satu menit</p><p id="ps" role="status">Memuat 0%</p><button id="exp" hidden>Explore</button></div>
+<p id="sub" aria-live="off"></p>
+<section id="pnl" class="off" aria-live="polite"></section>
+<nav id="nav" hidden aria-label="Pemberhentian"><button id="bk">Kembali</button><ol id="tt"></ol><button id="lj">Lanjut</button></nav>
+<div class="tb" id="tb" hidden><button id="bl">Lewati cerita</button><button id="bs" aria-pressed="true">Suara nyala</button><button id="bc">Versi teks</button></div></div>
+<dialog id="cv"><div><h2 style="font-size:32px">Raka Agi Saputra</h2><p>Full-stack developer dari Kota Metro, Lampung. Membangun aplikasi dari layar Android dan web sampai backend-nya.</p>
+<h3>Sekarang</h3><ul><li><b>Digitalisasi full stack, Great Giant Foods</b><span>Magang enam bulan lewat MagangHub, menambah fitur Android dengan Java</span></li></ul>
+<h3>Perjalanan</h3><ul><li><b>Mobile Developer, Rakamin dan Bank Mandiri</b><span>Oktober sampai November 2025</span></li><li><b>Magang IT, Bank BRI Cabang Metro</b><span>Juli sampai September 2025</span></li><li><b>Studi independen Android dan UI/UX, Infinite Learning</b><span>September sampai Desember 2024</span></li><li><b>S1 Informatika, Universitas Teknokrat Indonesia</b><span>2022 sampai 2026</span></li></ul>
+<h3>Penghargaan dan kegiatan, 2023</h3><ul><li>Juara II nasional, esai ilmiah Chemistry Expo XXVIII</li><li>Juara II, paper Bulan Inklusi Keuangan OJK Lampung</li><li>AI4IMPACT Apprenticeship, Terra AI</li><li>Relawan KIP Kuliah</li></ul>
+<h3>Proyek</h3><ul><li><b>Antrean LTeduh</b><span>Kotlin, Jetpack Compose, Go</span></li><li><b>Testerindo</b><span>Kotlin, Jetpack Compose, Go</span></li><li><b>Wifora</b><span>Kotlin, Jetpack Compose</span></li><li><b>AgriSynergi</b><span>Kotlin, Jetpack Compose, Google Maps, dikerjakan bersama tim</span></li><li><b>Permata Roti dan ADLV Store</b><span>Next.js</span></li><li><b>ondemande-ai-error-explaner</b><span>TypeScript, library npm</span></li></ul>
+<h3>Kontak</h3><p>rakaagisaputra@gmail.com</p><p class="bar"><a href="https://github.com/rakaascode" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/raka-agi-saputra" target="_blank" rel="noopener">LinkedIn</a><a href="https://rakaascode.site/" target="_blank" rel="noopener">rakaascode.site</a></p><button id="ct" style="justify-self:start">Tutup</button></div></dialog>
+<script src="gambar.js"></script>
+<script src="adegan.js"></script>
+<script src="utama.js"></script>
+</body>
+</html>
