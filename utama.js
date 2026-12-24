@@ -9,7 +9,7 @@ const ST=[['bengkel','Antrean LTeduh','<p>Aplikasi antrean servis motor. Pelangg
 ['kontak','Perjalanan berikutnya, bareng?','<p>Saya terbuka untuk mengobrol soal aplikasi yang ingin Anda bangun.</p><p class="bar"><a class="btn" href="mailto:rakaagisaputra@gmail.com">Kirim email</a></p><p>rakaagisaputra@gmail.com</p><p class="bar"><a href="https://github.com/rakaascode" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/raka-agi-saputra" target="_blank" rel="noopener">LinkedIn</a></p>','Kontak']];
 const cv=$('layar'),x=cv.getContext('2d'),pg=$('pg');let W=2,H=2,mutu=1,cx=800;
 const ukur=()=>{const d=Math.min(devicePixelRatio||1,1.6)*mutu,b=cv.getBoundingClientRect();W=cv.width=Math.max(2,b.width*d|0);H=cv.height=Math.max(2,b.height*d|0)};
-const mula=()=>{const s=Math.max(H/900,W/1720);x.setTransform(s,0,0,s,W/2-cx*s,H/2-450*s);return W/s};
+const mula=()=>{const s=Math.max(H/900,W/1720);x.setTransform(s,0,0,s,W/2-cx*s,mode==='film'?-(900-H/s)*.15*s:H/2-450*s);return W/s};
 let mode='muat',siap=0,t0=0,T0=performance.now(),pulas=0;const kini=()=>performance.now()/1000;
 
 // ---------- suara ----------
