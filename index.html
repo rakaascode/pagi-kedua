@@ -12,7 +12,7 @@
 h1,h2,h3{font-family:"Dela Gothic One","Arial Black",sans-serif;font-weight:400;margin:0;line-height:1.15;text-wrap:balance}p{margin:0}a{color:inherit;text-underline-offset:4px}
 button,.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:9px 20px;border-radius:999px;border:0;background:var(--krm);color:var(--mlm);font:700 16px/1.2 "Zen Kaku Gothic New",system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,transform .2s,opacity .4s}button:hover,.btn:hover{background:var(--jing)}button:active{transform:scale(.96)}:focus-visible{outline:3px solid var(--jing);outline-offset:3px}[hidden]{display:none!important}
 #pg{position:fixed;inset:0;touch-action:none}#layar{position:absolute;inset:0;width:100%;height:100%;display:block}
-#muat{position:absolute;left:50%;top:9%;transform:translateX(-50%);text-align:center;display:grid;gap:18px;justify-items:center;width:min(92%,640px)}#muat h1{font-size:clamp(40px,7vw,84px);text-shadow:0 4px 0 #1B1840,0 0 30px #1B1840aa}#muat p{font-size:18px;font-weight:700;text-shadow:0 0 4px #141338,0 1px 10px #141338,0 0 18px #141338}
+#muat{position:absolute;left:50%;top:9%;transform:translateX(-50%);text-align:center;display:grid;gap:18px;justify-items:center;width:min(92%,640px)}#muat h1{font-size:clamp(40px,7vw,84px);text-shadow:0 4px 0 #1B1840,0 0 30px #1B1840aa}#muat p{max-width:23em;text-wrap:balance;font-size:18px;font-weight:700;text-shadow:0 0 4px #141338,0 1px 10px #141338,0 0 18px #141338}
 #exp{font-size:20px;min-height:60px;padding:12px 40px;background:var(--jing)}#exp:hover{background:var(--krm)}.siap #exp{animation:dg 1.8s infinite}@keyframes dg{50%{box-shadow:0 0 0 14px #ff8a3d00}0%{box-shadow:0 0 0 0 #ff8a3daa}}
 #sub{position:absolute;left:50%;bottom:clamp(74px,12vh,110px);transform:translateX(-50%);width:max-content;max-width:min(92%,900px);padding:6px 18px;border-radius:10px;background:#0e1838b8;margin:0;text-align:center;font-weight:700;font-size:clamp(19px,2.1vw,27px);line-height:1.4;pointer-events:none}#sub:empty{display:none}
 .tb{position:absolute;right:16px;bottom:16px;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.tb button{min-height:44px;padding:8px 16px;font-size:15px;background:#0e1838c4;color:var(--krm)}.tb button:hover{background:var(--jing);color:var(--mlm)}
@@ -26,7 +26,7 @@ dialog{border:0;padding:0;border-radius:18px;background:var(--mlm);color:var(--k
 </head>
 <body>
 <div id="pg" class="muatan"><canvas id="layar" role="img" aria-label="Animasi perjalanan Raka dari Kota Metro"></canvas>
-<div id="muat"><h1>Pagi Kedua</h1><p>Perjalanan Raka Agi Saputra, full-stack developer dari Kota Metro</p><p id="sr">Dengan suara, sekitar satu menit</p><p id="ps" role="status">Memuat 0%</p><button id="exp" hidden>Explore</button></div>
+<div id="muat"><h1>Pagi Kedua</h1><p>Perjalanan Raka Agi Saputra, <span style="white-space:nowrap">full-stack developer</span> dari Kota Metro</p><p id="sr">Dengan suara, sekitar satu menit</p><p id="ps" role="status">Memuat 0%</p><button id="exp" hidden>Explore</button></div>
 <p id="sub" aria-live="off"></p>
 <section id="pnl" class="off" aria-live="polite"></section>
 <nav id="nav" hidden aria-label="Pemberhentian"><button id="bk">Kembali</button><ol id="tt"></ol><button id="lj">Lanjut</button></nav>
